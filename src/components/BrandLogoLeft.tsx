@@ -6,7 +6,12 @@ export const BrandLogoLeft = () => {
 
   if (!logos) {
     return (
-      <h1 className="text-xl font-bold text-black ml-2">OnlineStore</h1>
+      <div className="flex items-center space-x-2">
+        <div className="w-8 h-8 accent-gradient rounded-full flex items-center justify-center">
+          <span className="text-white font-bold text-sm">S</span>
+        </div>
+        <span className="text-xl font-bold text-foreground">SoleStyle</span>
+      </div>
     )
   }
 
@@ -14,15 +19,20 @@ export const BrandLogoLeft = () => {
 
   if (!mainLogoUrl) {
     return (
-      <h1 className="text-xl font-bold text-black ml-2">OnlineStore</h1>
+      <div className="flex items-center space-x-2">
+        <div className="w-8 h-8 accent-gradient rounded-full flex items-center justify-center">
+          <span className="text-white font-bold text-sm">S</span>
+        </div>
+        <span className="text-xl font-bold text-foreground">SoleStyle</span>
+      </div>
     )
   }
 
   return (
-    <a href="/" aria-label="Home" className="ml-2">
+    <a href="/" aria-label="SoleStyle - Inicio" className="flex items-center space-x-2">
       <img 
         src={mainLogoUrl} 
-        alt="Main logo"
+        alt="SoleStyle Logo"
         className="h-8 w-auto object-contain" 
       />
     </a>
